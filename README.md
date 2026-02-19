@@ -1,1 +1,3 @@
-# como-comprar-zcash-zec
+[**Cómo comprar Zcash (ZEC)**](https://topcryptoguide.com/como-comprar-zcash-zec/)
+
+Este artículo suele explicar **cómo comprar Zcash (ZEC)**, una criptomoneda centrada en **privacidad y anonimato** mediante tecnologías de conocimiento cero que ocultan detalles de las transacciones. Para adquirir ZEC generalmente se requiere **crear una cuenta en un exchange de confianza** que lo liste (por ejemplo Binance, MEXC, Kraken o Gemini), **verificar la identidad** si corresponde, depositar fondos con tarjeta, transferencia o stablecoins como USDT y luego ejecutar la compra desde el mercado spot. Alternativamente, algunos servicios permiten **comprar directamente con tarjeta de crédito/débito**. Tras la compra, se recomienda mover ZEC a tu **wallet segura** para proteger tus claves privadas. :contentReference[oaicite:0]{index=0}
